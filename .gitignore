@@ -1,0 +1,26 @@
+# Fichiers générés par OpenSCAD
+*.stl
+*.amf
+*.3mf
+*.png
+*.echo
+*.ast
+*.term
+*.jscad
+
+# Dossiers OpenSCAD
+.openscad_deps
+
+# Bambu Studio / slicers
+*.gcode
+*.bgcode
+*.3mf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Éditeurs
+*.swp
+*~
+.vscode/
